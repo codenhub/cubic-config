@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=https://cubic.dev/schema/cubic-repository-config.schema.json
+# Organization-wide cubic settings. A repository's own cubic.yaml overrides
+# these field by field.
+#
+# Reviews run only when asked for with `@cubic-dev-ai review this PR`, as each
+# repository's CONTRIBUTING.md ("AI review") describes. Ignoring every head
+# branch stops automatic reviews and leaves requested ones working;
+# `reviews.enabled: false` would turn reviews off altogether.
+version: 1
+reviews:
+  ignore:
+    head_branches:
+      - "*"
+      - "**"
